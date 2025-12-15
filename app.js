@@ -1,3 +1,3 @@
 import chalk from "chalk"
 
-console.log(chalk.bgGreen("Hello World"));
+console.log(chalk.bgGreen("Hello Boolean"));
